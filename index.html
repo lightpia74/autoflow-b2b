@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AutoFlow — B2B 업무 자동화 대행 허브 | 세금계산서·주문·입찰·SNS 자동화</title>
+<meta name="description" content="세금계산서·견적, 쇼핑몰 주문·송장, 공공입찰·리드, 숏폼·SNS 발행을 자동화해 드립니다. 구축 50만~300만 원대, 2~4주, 인수인계까지. 즉시 ROI 계산기와 업종별 패키지 견적 시뮬레이터로 예상 견적을 바로 확인하세요.">
+<meta name="keywords" content="B2B 업무 자동화, 세금계산서 자동화, 견적 자동화, 주문 송장 자동화, 나라장터 입찰 자동화, SNS 자동 발행, 업무 자동화 대행">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AutoFlow — B2B 업무 자동화 대행 허브">
+<meta property="og:description" content="반복 업무는 자동화하고, 사람은 영업만. 구축 50만 원부터 · 2~4주 · 인수인계까지.">
+<meta property="og:url" content="https://lightpia74.github.io/autoflow-b2b/">
+<meta property="og:image" content="https://lightpia74.github.io/autoflow-b2b/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08182a">
+<link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<link rel="apple-touch-icon" href="data:image/webp;base64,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">
+<style>
+:root{
+  --ink:#0a1424; --ink-2:#12233a; --muted:#5a6a7e; --line:#e2e9ef; --line-2:#eef3f6;
+  --bg:#f5f9f8; --mint:#12b99a; --mint-2:#0b9279; --mint-soft:#e2f8f1; --mint-ink:#04352b;
+  --amber:#f4b740; --navy:#08182a; --navy-2:#0c2438; --radius:22px;
+  --shadow:0 14px 34px rgba(9,36,30,.09); --shadow-sm:0 6px 18px rgba(9,36,30,.07);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.64;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;letter-spacing:-.025em;line-height:1.22}
+p{margin:0}
+.wrap{width:min(var(--maxw),calc(100% - 40px));margin:0 auto}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid #0b9279;outline-offset:2px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(10,32,26,.08)}
+.head-in{display:flex;align-items:center;gap:26px;height:68px;position:relative}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.brand img{width:36px;height:36px;border-radius:11px;background:var(--mint-soft);padding:1px;object-fit:contain}
+.brand span{display:block;line-height:1.12}
+.brand b{font-size:18px;letter-spacing:-.02em;display:block}
+.brand small{font-size:11px;color:var(--muted);letter-spacing:.02em}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{font-size:14px;font-weight:600;color:#2d3f52;text-decoration:none;padding:9px 11px;border-radius:10px}
+.nav a:hover{background:var(--mint-soft);color:var(--mint-ink)}
+.head-cta{flex:none}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:20px;line-height:1;cursor:pointer}
+@media (max-width:1020px){
+  .nav{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:var(--shadow);flex-direction:column;gap:2px}
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;font-size:15px}
+  .menu-btn{display:block}
+  .btn.head-cta{display:none}
+}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:14px;padding:14px 22px;border:1px solid transparent;cursor:pointer;transition:transform .14s ease,box-shadow .18s ease,background .18s ease,color .18s ease;font-size:15.5px;letter-spacing:-.01em}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:linear-gradient(180deg,#19c9a7,#0da085);color:#03271f;box-shadow:0 12px 26px rgba(14,170,140,.30)}
+.btn-primary:hover{box-shadow:0 14px 30px rgba(14,170,140,.38)}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-outline:hover{border-color:#b9d8cf;background:#f7fdfb}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-sm{padding:10px 15px;border-radius:11px;font-size:13.5px}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:74px 0 68px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(58% 72% at 84% 14%,rgba(22,199,165,.34),transparent 62%),radial-gradient(44% 55% at 4% 96%,rgba(72,138,255,.22),transparent 64%),linear-gradient(180deg,#071524 0%,#0b2338 100%)}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:58px 58px;-webkit-mask-image:radial-gradient(72% 72% at 46% 42%,#000 0%,transparent 86%);mask-image:radial-gradient(72% 72% at 46% 42%,#000 0%,transparent 86%)}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.07fr .93fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(25,201,167,.14);border:1px solid rgba(25,201,167,.36);color:#8ff3dd;font-size:13px;font-weight:700;letter-spacing:.01em;margin-bottom:20px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#38e7c4;box-shadow:0 0 0 4px rgba(56,231,196,.18);display:inline-block}
+.hero h1{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.04em;line-height:1.13}
+.hero h1 em{font-style:normal;background:linear-gradient(92deg,#5cf0cf,#9ef7d8 55%,#ffe08a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin-top:20px;font-size:clamp(15.5px,1.4vw,18px);color:#c6d7e4;max-width:56ch;line-height:1.72}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-checks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:26px;padding:0;list-style:none;color:#d5e5ef;font-size:13.8px;font-weight:600}
+.hero-checks li{display:flex;align-items:center;gap:7px}
+.hero-checks svg{width:17px;height:17px;flex:none;color:#3fe3c0}
+.hero-visual{position:relative;min-height:470px}
+.hv-card{position:relative;margin:0 auto;width:min(100%,480px);aspect-ratio:1/.98;border-radius:32px;background:linear-gradient(158deg,#f4fffb 0%,#c9f2e5 100%);box-shadow:0 30px 60px rgba(0,0,0,.32),inset 0 0 0 1px rgba(255,255,255,.55);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.hv-card::before{content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.9),rgba(255,255,255,0) 68%);top:2%;left:6%}
+.hv-card img{position:relative;width:92%;max-width:440px;height:auto;transform:translateY(1%);mix-blend-mode:multiply}
+.hv-live{position:absolute;top:18px;left:18px;display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.86);color:#0a4f40;border:1px solid rgba(11,146,121,.22);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700}
+.hv-live i{width:7px;height:7px;border-radius:50%;background:#12b99a;box-shadow:0 0 0 4px rgba(18,185,154,.16)}
+.hv-chip{position:absolute;background:rgba(9,24,40,.82);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);border-radius:16px;padding:12px 15px;box-shadow:0 14px 30px rgba(0,0,0,.32);color:#fff;line-height:1.3}
+.hv-chip b{display:block;font-size:17px;letter-spacing:-.02em}
+.hv-chip span{font-size:11.5px;color:#a7c0d0}
+.hv-flow{left:-20px;top:16%;display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:#bff4e7;padding:11px 13px}
+.hv-flow s{text-decoration:none;color:#3fe3c0}
+.hv-stat{right:-14px;top:44%}
+.hv-stat b{color:#6ff3d5}
+.hv-note{left:8px;bottom:26px}
+.hv-note b{color:#ffdc86}
+@media (max-width:960px){
+  .hero{padding:52px 0 48px}
+  .hero-in{grid-template-columns:1fr;gap:36px}
+  .hero-visual{min-height:0}
+  .hv-flow{left:-6px;top:8px}
+  .hv-stat{right:-6px}
+  .hv-note{left:-6px;bottom:14px}
+}
+@media (max-width:480px){
+  .hv-flow{font-size:10px;padding:8px 9px;gap:4px;left:0}
+  .hv-chip b{font-size:15px}
+  .hv-stat{right:0}
+}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:26px 18px;text-align:center;border-right:1px solid var(--line-2)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;color:var(--navy)}
+.stat b i{font-style:normal;color:var(--mint-2)}
+.stat span{display:block;margin-top:4px;font-size:13px;color:var(--muted);font-weight:600}
+@media (max-width:760px){.stats-in{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line-2)}}
+
+/* sections */
+section.block{padding:84px 0}
+.sec-head{max-width:760px;margin-bottom:38px}
+.kicker{display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--mint-2);text-transform:uppercase;margin-bottom:10px}
+.sec-head h2{font-size:clamp(26px,3.4vw,40px);font-weight:800;letter-spacing:-.035em}
+.sec-head p{margin-top:12px;color:var(--muted);font-size:16px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.svc{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;background:#fff;box-shadow:var(--shadow-sm);transition:transform .16s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#c9e7de}
+.svc-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.svc-ico{width:46px;height:46px;border-radius:13px;background:var(--mint-soft);display:grid;place-items:center;color:var(--mint-ink);flex:none}
+.svc-ico svg{width:24px;height:24px}
+.svc-no{margin-left:auto;font-size:12px;font-weight:800;color:#9db3c1;letter-spacing:.08em}
+.svc h3{font-size:21px;font-weight:800;letter-spacing:-.025em}
+.svc .desc{margin-top:8px;color:var(--muted);font-size:14.6px}
+.svc ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.svc ul li{position:relative;padding-left:22px;font-size:14.2px;color:#26384b}
+.svc ul li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--mint)}
+.svc-foot{display:flex;align-items:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.svc-tag{font-size:12.5px;font-weight:700;color:var(--mint-ink);background:var(--mint-soft);border-radius:999px;padding:5px 10px}
+.svc-foot .btn{margin-left:auto}
+.extra-mods{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.extra-mods strong{font-size:13.5px;color:var(--ink-2);margin-right:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#33475b;border:1px solid var(--line);background:#fbfdfd;border-radius:999px;padding:8px 13px}
+.chip i{width:5px;height:5px;border-radius:50%;background:var(--mint);display:inline-block}
+@media (max-width:860px){.svc-grid{grid-template-columns:1fr}}
+
+/* process */
+.process{background:linear-gradient(180deg,#f4faf8 0%,#eef8f5 100%);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative}
+.step-no{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#7df1d7;font-size:13.5px;font-weight:800;margin-bottom:14px}
+.step h3{font-size:17.5px;font-weight:800}
+.step p{margin-top:7px;color:var(--muted);font-size:13.8px;line-height:1.64}
+.step time{display:inline-block;margin-top:14px;font-size:12px;font-weight:800;color:var(--mint-2);letter-spacing:.03em}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* calculators shared */
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.panel h3{font-size:16px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+.range-field{margin-top:20px}
+.range-field:first-child{margin-top:0}
+.rf-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:8px}
+.rf-top label{font-size:14px;font-weight:700;color:#22374a}
+.rf-top output{font-size:16px;font-weight:800;color:var(--mint-ink);letter-spacing:-.01em;white-space:nowrap}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:999px;background:linear-gradient(90deg,var(--mint) var(--fill,50%),#e2ece9 var(--fill,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--mint);box-shadow:0 4px 10px rgba(9,90,72,.25);margin-top:-8px}
+input[type=range]::-moz-range-track{height:8px;border-radius:999px;background:#e2ece9}
+input[type=range]::-moz-range-progress{height:8px;border-radius:999px;background:var(--mint)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--mint);box-shadow:0 4px 10px rgba(9,90,72,.25)}
+.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.num-field{margin-top:20px;display:grid;grid-template-columns:1fr auto;gap:8px 10px;align-items:center}
+.num-field label{font-size:14px;font-weight:700;color:#22374a}
+.num-input{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:#fbfdfd;min-width:180px}
+.num-input:focus-within{border-color:var(--mint);box-shadow:0 0 0 3px rgba(18,185,154,.14)}
+.num-input input{width:100%;border:0;background:transparent;padding:11px 0;font-weight:800;font-size:15.5px;text-align:right;outline:none;min-width:0}
+.num-input span{font-size:13px;color:var(--muted);font-weight:700}
+.num-field .hint{grid-column:1/-1;margin-top:-2px}
+@media (max-width:920px){.calc-grid{grid-template-columns:1fr}.panel{padding:22px 18px}.num-field{grid-template-columns:1fr}.num-input{min-width:0}}
+
+/* ROI result */
+.roi-result{background:linear-gradient(165deg,#0a1c30 0%,#0c2a3f 100%);color:#fff;border-color:transparent}
+.roi-result .panel-k{font-size:12px;font-weight:800;letter-spacing:.1em;color:#6ff3d5;text-transform:uppercase}
+.roi-big{display:flex;align-items:baseline;gap:8px;margin-top:8px}
+.roi-big b{font-size:clamp(38px,4.6vw,54px);font-weight:800;letter-spacing:-.04em;color:#6ff3d5;line-height:1}
+.roi-big span{font-size:15px;color:#a9c4d6;font-weight:700}
+.roi-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.roi-metric{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px 15px}
+.roi-metric span{display:block;font-size:12px;color:#9db8ca;font-weight:600}
+.roi-metric b{display:block;margin-top:3px;font-size:19px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.bars{margin-top:18px;display:grid;gap:9px}
+.bar-row{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:center;font-size:12px;color:#a9c4d6}
+.bar-track{height:12px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#ff9b73,#ff6f61);width:0;transition:width .35s ease}
+.bar-fill.after{background:linear-gradient(90deg,#38e7c4,#19c9a7)}
+.roi-say{margin-top:16px;padding:13px 15px;border-radius:14px;background:rgba(111,243,213,.1);border:1px solid rgba(111,243,213,.28);font-size:13.5px;font-weight:600;color:#d9fff5;line-height:1.56}
+.roi-note{margin-top:12px;font-size:11.5px;color:#87a4b8;line-height:1.55}
+
+/* simulator */
+.q-grid{display:grid;grid-template-columns:1.07fr .93fr;gap:22px;align-items:start}
+.q-fieldset{border:0;padding:0;margin:0 0 22px}
+.q-fieldset:last-child{margin-bottom:0}
+.q-legend{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.q-legend i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;background:var(--navy);color:#7df1d7;font-size:11px;font-style:normal;font-weight:800}
+.opt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span.box{display:block;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;transition:border-color .15s ease,background .15s ease,box-shadow .15s ease}
+.opt input:focus-visible + span.box{outline:3px solid #0b9279;outline-offset:2px}
+.opt span.box b{display:block;font-size:14px;font-weight:700;letter-spacing:-.01em}
+.opt span.box small{display:block;margin-top:2px;font-size:11.5px;color:var(--muted);line-height:1.45}
+.opt input:checked + span.box{border-color:var(--mint);background:var(--mint-soft);box-shadow:inset 0 0 0 1px var(--mint)}
+.opt .price{margin-left:auto;font-size:12px;font-weight:800;color:var(--mint-2);white-space:nowrap}
+.opt span.box .row{display:flex;align-items:center;gap:6px}
+.mods .opt span.box{padding:11px 13px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg .opt span.box{padding:10px 14px;font-size:13.5px;font-weight:700;text-align:center}
+.seg .opt{flex:1;min-width:112px}
+.seg .opt span.box b{font-size:13.5px;font-weight:700}
+.seg .opt span.box small{font-size:11px}
+.links-row{display:flex;align-items:center;gap:12px}
+.links-row output{font-weight:800;font-size:16px;color:var(--mint-ink);min-width:38px;text-align:center}
+.stepper{display:flex;gap:6px}
+.step-btn{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:#fff;font-size:18px;font-weight:700;cursor:pointer;line-height:1}
+.step-btn:hover{border-color:var(--mint);background:var(--mint-soft)}
+
+.q-summary{position:sticky;top:88px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.qs-head{background:linear-gradient(150deg,#0a1c30,#0d3048);color:#fff;padding:20px 22px 18px}
+.qs-head span{font-size:12px;font-weight:700;color:#8fe6d6;letter-spacing:.06em}
+.qs-range{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-top:4px}
+.qs-range b{font-size:clamp(21px,2.3vw,27px);font-weight:800;letter-spacing:-.03em}
+.qs-range small{font-size:13px;color:#a9c4d6;font-weight:600}
+.qs-body{padding:20px 22px 22px}
+.qs-kpis{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.qs-kpi{border:1px solid var(--line-2);background:#f7fbfa;border-radius:13px;padding:11px 13px}
+.qs-kpi span{display:block;font-size:11.5px;color:var(--muted);font-weight:600}
+.qs-kpi b{display:block;margin-top:2px;font-size:16px;font-weight:800;letter-spacing:-.01em}
+.qs-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:7px}
+.qs-list li{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#33475b}
+.qs-list li b{font-weight:700;white-space:nowrap}
+.qs-list li.total{border-top:1px dashed var(--line);padding-top:8px;margin-top:3px;font-weight:800;color:var(--ink)}
+.qs-incl{margin:14px 0 0;padding:11px 13px;border-radius:13px;background:var(--mint-soft);font-size:12px;color:#144b3d;line-height:1.55}
+.qs-note{font-size:11.5px;color:var(--muted);margin-top:10px;line-height:1.55}
+.qs-note.warn{color:#9a5b00;background:#fff6e2;border:1px solid #ffe1a6;border-radius:11px;padding:9px 11px;font-weight:600}
+.qs-actions{display:grid;gap:8px;margin-top:16px}
+.qs-actions .btn{padding:12px 16px;font-size:14px;border-radius:12px}
+.qs-actions .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:920px){.q-grid{grid-template-columns:1fr}.q-summary{position:static}.opt-grid{grid-template-columns:1fr}}
+
+/* packages */
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.pk{border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;background:#fff;display:flex;flex-direction:column;position:relative;box-shadow:var(--shadow-sm)}
+.pk.pop{border-color:var(--mint);box-shadow:0 20px 44px rgba(14,150,122,.18)}
+.pk-badge{position:absolute;top:-12px;left:24px;background:var(--mint);color:#03271f;font-size:11.5px;font-weight:800;padding:4px 11px;border-radius:999px}
+.pk h3{font-size:20px;font-weight:800}
+.pk .pk-sub{font-size:13.5px;color:var(--muted);margin-top:4px;min-height:42px}
+.pk-price{margin-top:14px;display:flex;align-items:baseline;gap:4px}
+.pk-price b{font-size:30px;font-weight:800;letter-spacing:-.035em}
+.pk-price span{font-size:13px;color:var(--muted);font-weight:600}
+.pk ul{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:9px}
+.pk ul li{display:flex;gap:8px;font-size:13.8px;color:#2c3f52}
+.pk ul svg{width:17px;height:17px;flex:none;color:var(--mint-2);margin-top:3px}
+.pk .btn{margin-top:auto}
+@media (max-width:900px){.pk-grid{grid-template-columns:1fr}.pk .pk-sub{min-height:0}}
+
+/* why */
+.why{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 70% at 90% 10%,rgba(22,199,165,.25),transparent 60%)}
+.why .wrap{position:relative}
+.why .kicker{color:#6ff3d5}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#a9c4d6}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.why-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:18px;padding:22px 22px}
+.why-card h3{font-size:17px;font-weight:800;display:flex;align-items:center;gap:9px}
+.why-card h3 svg{width:20px;height:20px;color:#5ff0cf;flex:none}
+.why-card p{margin-top:8px;font-size:13.8px;color:#b8cdda;line-height:1.66}
+.tool-strip{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tool-strip span{font-size:12.5px;color:#bfe6dc;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 12px;font-weight:600}
+@media (max-width:760px){.why-grid{grid-template-columns:1fr}}
+
+/* faq */
+.faq-list{display:grid;gap:10px;max-width:900px;margin:0 auto}
+details.faq{border:1px solid var(--line);border-radius:16px;background:#fff;padding:0 20px}
+details.faq summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;font-weight:700;font-size:15.5px;position:relative}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:21px;color:var(--mint-2);font-weight:600;line-height:1}
+details.faq[open]{border-color:#cbeee4;background:#fbfefd}
+details.faq[open] summary::after{content:"–"}
+details.faq p{padding:0 0 18px;color:var(--muted);font-size:14.2px;line-height:1.7}
+
+/* contact */
+.contact{background:linear-gradient(180deg,#f2faf7,#e9f7f2);border-top:1px solid var(--line-2)}
+.contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:34px;align-items:start}
+.contact h2{font-size:clamp(26px,3.2vw,38px);font-weight:800;letter-spacing:-.035em}
+.contact .lead{color:var(--muted);margin-top:12px;font-size:15.5px}
+.contact-points{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.contact-points li{display:flex;gap:10px;align-items:flex-start;font-size:14.2px;font-weight:600;color:#22374a}
+.contact-points svg{width:19px;height:19px;color:var(--mint-2);flex:none;margin-top:4px}
+.contact-note{margin-top:18px;font-size:12.5px;color:var(--muted)}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.frow{display:block;margin-bottom:14px}
+.frow label{display:block;font-size:13px;font-weight:700;color:#22374a;margin-bottom:6px}
+.frow input,.frow select,.frow textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;background:#fbfdfd;font-size:14.5px;outline:none}
+.frow input:focus,.frow select:focus,.frow textarea:focus{border-color:var(--mint);box-shadow:0 0 0 3px rgba(18,185,154,.14)}
+.frow textarea{min-height:88px;resize:vertical}
+.frow-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.form-actions .btn{flex:1;min-width:170px;padding:12px 14px;font-size:14px;border-radius:12px}
+.inq-preview{margin-top:14px;padding:13px 14px;border-radius:12px;background:#f6fbf9;border:1px dashed #cfe7df;font-size:12.5px;color:#3d5366;white-space:pre-wrap;line-height:1.6;display:none}
+.inq-preview.show{display:block}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}.frow-2{grid-template-columns:1fr}}
+
+/* footer */
+footer.site-foot{background:#07131f;color:#9fb8c7;padding:40px 0 30px}
+.foot-top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-start}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#fff}
+.foot-brand img{width:36px;height:36px;border-radius:11px;background:var(--mint-soft);padding:1px}
+.foot-brand b{font-size:17px}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px}
+.foot-links a{text-decoration:none;color:#b9d0dd}
+.foot-links a:hover{color:#7df1d7}
+.foot-info{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;line-height:1.8}
+.foot-info b{color:#cfe1ea}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#0a1c30;color:#e9fff9;padding:12px 18px;border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 16px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:90;max-width:calc(100% - 32px);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* print sheet */
+.print-sheet{display:none}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff !important}
+  body > *:not(.print-sheet){display:none !important}
+  .print-sheet{display:block;color:#111;font-size:9.4pt;line-height:1.42;font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+  .print-sheet .ps-head{display:flex;align-items:center;justify-content:space-between;border-bottom:2.5px solid #0a1424;padding-bottom:7px;margin-bottom:9px}
+  .print-sheet .ps-brand{display:flex;align-items:center;gap:8px}
+  .print-sheet .ps-brand img{width:30px;height:30px;border-radius:8px}
+  .print-sheet .ps-brand b{font-size:16pt;letter-spacing:-.02em}
+  .print-sheet .ps-brand small{display:block;font-size:8pt;color:#555}
+  .print-sheet .ps-doc{text-align:right;font-size:8.5pt;color:#444}
+  .print-sheet h1{font-size:18.5pt;letter-spacing:-.03em;margin:0 0 3px}
+  .print-sheet .ps-lead{font-size:8.8pt;color:#444;margin-bottom:8px}
+  .print-sheet .ps-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:8px}
+  .print-sheet .ps-meta div{border:1px solid #d8dee5;border-radius:6px;padding:4px 7px}
+  .print-sheet .ps-meta span{display:block;font-size:7.5pt;color:#666}
+  .print-sheet .ps-meta b{font-size:9.5pt}
+  .print-sheet h2{font-size:10.5pt;margin:8px 0 3px;padding-left:7px;border-left:4px solid #12b99a;letter-spacing:-.02em}
+  .print-sheet p{margin:0 0 5px}
+  .print-sheet ul{margin:0 0 5px;padding-left:16px}
+  .print-sheet li{margin:2px 0}
+  .print-sheet table{width:100%;border-collapse:collapse;font-size:9pt}
+  .print-sheet th,.print-sheet td{border:1px solid #cfd8e0;padding:3.5px 6px;text-align:left}
+  .print-sheet th{background:#f0f7f5;font-weight:700}
+  .print-sheet td.r,.print-sheet th.r{text-align:right;white-space:nowrap}
+  .print-sheet .ps-total{font-size:12pt;font-weight:800}
+  .print-sheet .ps-box{border:1px solid #cfd8e0;border-radius:7px;padding:6px 9px;background:#f8fbfa;margin:5px 0}
+  .print-sheet .ps-grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .print-sheet .ps-foot{margin-top:8px;padding-top:6px;border-top:1px solid #b9c3cd;font-size:7.6pt;color:#555}
+  .print-sheet .ps-avoid{break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="ic-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="ic-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l4 4v14H7zM14 3v4h4M9.5 12h6M9.5 15.5h6M9.5 8.8h2.5"/></symbol>
+  <symbol id="ic-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8L12 3.5 20.5 8v8L12 20.5 3.5 16zM3.5 8L12 12.5 20.5 8M12 12.5v8M7.7 5.8l8.6 4.7"/></symbol>
+  <symbol id="ic-gov" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3 9.5L12 4l9 5.5M4.5 10h15M6 10v8M10 10v8M14 10v8M18 10v8M3.5 19.5h17M3.5 21h17"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="currentColor" d="M10 9.2l5 2.8-5 2.8z"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v5.5c0 4.6-3 8-7.5 9.5-4.5-1.5-7.5-4.9-7.5-9.5V6z M9 12l2.2 2.2L15.5 10"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.3" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="ic-swap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 8.5h14.5M15 5l3.5 3.5L15 12M20 15.5H5.5M9 12l-3.5 3.5L9 19"/></symbol>
+  <symbol id="ic-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M10.7 12.8L19 4.5M15.5 8l3 3M13 10.5l2 2"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11.5" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M15.5 8.5V6.2A1.7 1.7 0 0013.8 4.5H6.2A1.7 1.7 0 004.5 6.2v7.6a1.7 1.7 0 001.7 1.7h2.3"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.9"/><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4.5 7.5l7.5 5.5 7.5-5.5"/></symbol>
+</svg>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="AutoFlow 홈">
+      <img src="data:image/webp;base64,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" width="36" height="36" alt="">
+      <span><b>AutoFlow</b><small>B2B 업무 자동화 대행</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#services">자동화 서비스</a>
+      <a href="#process">진행 절차</a>
+      <a href="#roi">ROI 계산기</a>
+      <a href="#quote">패키지 견적</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm head-cta" href="#contact">무료 진단 신청</a>
+    <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow"><i></i>B2B 업무 자동화 대행 · 구축 50만 원부터</span>
+        <h1>반복 업무는 <em>자동화</em>하고,<br>사람은 영업만 하세요.</h1>
+        <p class="lead">세금계산서·견적, 쇼핑몰 주문·송장, 공공입찰 리드, 숏폼·SNS 발행까지. 손으로 복사·붙여넣기 하던 업무를 하나로 연결해 <b>하루 1~3시간</b>을 되찾아 드립니다. 2~4주 구축, 인수인계까지.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#roi">내 업무 ROI 계산하기</a>
+          <a class="btn btn-ghost" href="#quote">업종별 패키지 견적 보기</a>
+        </div>
+        <ul class="hero-checks">
+          <li><svg><use href="#ic-check"/></svg>기존 프로그램 교체 없이 연동</li>
+          <li><svg><use href="#ic-check"/></svg>계약 전 고정 견적</li>
+          <li><svg><use href="#ic-check"/></svg>락인 없는 전면 인수인계</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-card">
+          <span class="hv-live"><i></i>자동화 파이프라인 가동 중</span>
+          <img src="data:image/webp;base64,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" width="760" height="760" alt="AutoFlow 마스코트 엘루 전신 캐릭터">
+        </div>
+        <div class="hv-chip hv-flow" aria-hidden="true">
+          <span>주문 수집</span><s>→</s><span>자동 정리</span><s>→</s><span>발송·정산</span>
+        </div>
+        <div class="hv-chip hv-stat"><b>월 27시간</b><span>평균 절감 효과</span></div>
+        <div class="hv-chip hv-note"><b>50만 원~</b><span>구축 2~4주 · 인수인계</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="핵심 지표">
+    <div class="wrap stats-in">
+      <div class="stat"><b><i>30분</i> 무료</b><span>업무 진단</span></div>
+      <div class="stat"><b><i>2~4</i>주</b><span>평균 구축 기간</span></div>
+      <div class="stat"><b><i>50~300</i>만 원</b><span>구축 견적 범위 (1회)</span></div>
+      <div class="stat"><b><i>1</i>개월</b><span>무상 수정 · A/S 포함</span></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Services</span>
+        <h2>어떤 일을 자동화할 수 있나요?</h2>
+        <p>매일 반복되는 4가지 핵심 업무를 중심으로, 끊긴 흐름 없이 한 번에 연결합니다. 아래 버튼을 누르면 해당 업무가 견적 시뮬레이터에 자동으로 담깁니다.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <div class="svc-top">
+            <span class="svc-ico"><svg><use href="#ic-doc"/></svg></span>
+            <h3>세금계산서·견적 자동화</h3>
+            <span class="svc-no">01</span>
+          </div>
+          <p class="desc">견적서 승인부터 세금계산서 발행·메일 발송, 입금 확인과 미수금 리마인드까지 한 흐름으로.</p>
+          <ul>
+            <li>견적서 양식 → 승인 → 계산서 발행·발송 자동화</li>
+            <li>입금 내역 대조와 미수금 알림 자동 전송</li>
+            <li>고객·품목·단가 이력 장부 자동 정리</li>
+          </ul>
+          <div class="svc-foot">
+            <span class="svc-tag">시작가 90만 원~ · 월 12~20시간 절감</span>
+            <button class="btn btn-outline btn-sm" type="button" data-module="tax">견적에 담기</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-top">
+            <span class="svc-ico"><svg><use href="#ic-box"/></svg></span>
+            <h3>쇼핑몰 주문·송장 통합</h3>
+            <span class="svc-no">02</span>
+          </div>
+          <p class="desc">여러 채널의 주문을 한 장부로 모으고, 송장 입력·배송 안내·정산 집계를 자동으로.</p>
+          <ul>
+            <li>채널별 주문 수집 → 통합 주문 장부</li>
+            <li>송장 일괄 등록·발송 알림·환불 집계</li>
+            <li>일별·월별 매출·정산 리포트 자동 생성</li>
+          </ul>
+          <div class="svc-foot">
+            <span class="svc-tag">시작가 110만 원~ · 월 15~25시간 절감</span>
+            <button class="btn btn-outline btn-sm" type="button" data-module="order">견적에 담기</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-top">
+            <span class="svc-ico"><svg><use href="#ic-gov"/></svg></span>
+            <h3>공공입찰·리드 수집 파이프라인</h3>
+            <span class="svc-no">03</span>
+          </div>
+          <p class="desc">신규 공고를 매일 자동 수집하고, 조건에 맞는 건만 골라 담당자에게 알림을 보냅니다.</p>
+          <ul>
+            <li>공고 키워드·지역·금액 조건 자동 필터</li>
+            <li>마감 D-day·변경 공고 자동 알림</li>
+            <li>업체·담당자 리드 장부와 접촉 기록 관리</li>
+          </ul>
+          <div class="svc-foot">
+            <span class="svc-tag">시작가 150만 원~ · 놓치는 공고 0건</span>
+            <button class="btn btn-outline btn-sm" type="button" data-module="bid">견적에 담기</button>
+          </div>
+        </article>
+        <article class="svc">
+          <div class="svc-top">
+            <span class="svc-ico"><svg><use href="#ic-play"/></svg></span>
+            <h3>숏폼·SNS 자동 발행</h3>
+            <span class="svc-no">04</span>
+          </div>
+          <p class="desc">콘텐츠 캘린더에 올리면 예약 발행·댓글 수집·주간 성과 리포트까지 알아서.</p>
+          <ul>
+            <li>채널별 예약 발행·게시물 자동 배포</li>
+            <li>댓글·문의 수집 → 응대 대기 목록</li>
+            <li>주간 조회·유입 성과 리포트 자동 발송</li>
+          </ul>
+          <div class="svc-foot">
+            <span class="svc-tag">시작가 80만 원~ · 주 5~10시간 절감</span>
+            <button class="btn btn-outline btn-sm" type="button" data-module="sns">견적에 담기</button>
+          </div>
+        </article>
+      </div>
+      <div class="extra-mods">
+        <strong>추가 모듈</strong>
+        <span class="chip"><i></i>알림톡·문자·메일 자동 발송</span>
+        <span class="chip"><i></i>주간 리포트·대시보드</span>
+        <span class="chip"><i></i>AI 문의·리뷰 분류·요약</span>
+        <span class="chip"><i></i>기존 ERP·홈페이지 연동</span>
+        <span class="chip"><i></i>재고·발주 경고</span>
+        <span class="chip"><i></i>급여·정산표 자동화</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2>진단부터 인수인계까지, 4단계.</h2>
+        <p>범위가 정해지면 금액과 일정을 서면으로 확정합니다. 진행 중 범위 밖 작업은 사전 승인 없이 진행하지 않습니다.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="step-no">01</span>
+          <h3>30분 무료 진단</h3>
+          <p>지금 쓰는 도구와 반복 업무 흐름을 듣고, 자동화할 수 있는 구간을 찾아 드립니다.</p>
+          <time>Day 0</time>
+        </article>
+        <article class="step">
+          <span class="step-no">02</span>
+          <h3>설계·고정 견적</h3>
+          <p>자동화 범위·일정·금액을 서면으로 확정합니다. 추가 비용 조건도 이때 모두 밝힙니다.</p>
+          <time>Day 1~3</time>
+        </article>
+        <article class="step">
+          <span class="step-no">03</span>
+          <h3>구축·병렬 테스트</h3>
+          <p>실제 데이터로 기존 방식과 나란히 돌려 검증한 뒤 전환합니다. 실패 시 되돌릴 수 있습니다.</p>
+          <time>Day 3~14</time>
+        </article>
+        <article class="step">
+          <span class="step-no">04</span>
+          <h3>인수·교육</h3>
+          <p>매뉴얼·스크립트·계정을 모두 넘기고 담당자를 교육합니다. 1개월 무상 수정 포함.</p>
+          <time>Day 14~28</time>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROI -->
+  <section class="block" id="roi">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Instant ROI</span>
+        <h2>즉시 ROI 계산기</h2>
+        <p>인원·시간·인건비를 조정하면 월 절감 시간과 투자 회수 기간이 바로 계산됩니다. 보수적으로, 시간 환산만 반영했습니다.</p>
+      </div>
+      <div class="calc-grid">
+        <div class="panel">
+          <h3>내 업무 조건</h3>
+          <div class="range-field">
+            <div class="rf-top"><label for="roiPeople">반복 업무 담당 인원</label><output id="outPeople" for="roiPeople">2명</output></div>
+            <input id="roiPeople" type="range" min="1" max="10" step="1" value="2">
+          </div>
+          <div class="range-field">
+            <div class="rf-top"><label for="roiHours">1인당 하루 반복업무 시간</label><output id="outHours" for="roiHours">2시간</output></div>
+            <input id="roiHours" type="range" min="0.5" max="6" step="0.5" value="2">
+          </div>
+          <div class="range-field">
+            <div class="rf-top"><label for="roiDays">월 근무일</label><output id="outDays" for="roiDays">22일</output></div>
+            <input id="roiDays" type="range" min="20" max="26" step="1" value="22">
+          </div>
+          <div class="range-field">
+            <div class="rf-top"><label for="roiCost">시간당 인건비</label><output id="outCost" for="roiCost">20,000원</output></div>
+            <input id="roiCost" type="range" min="10000" max="50000" step="1000" value="20000">
+            <p class="hint">월급 ÷ 209시간 기준. 4대보험·간접비를 넣으면 보통 25,000~30,000원입니다.</p>
+          </div>
+          <div class="range-field">
+            <div class="rf-top"><label for="roiRate">자동화로 줄어드는 비율</label><output id="outRate" for="roiRate">70%</output></div>
+            <input id="roiRate" type="range" min="50" max="90" step="5" value="70">
+          </div>
+          <div class="num-field">
+            <label for="roiSetup">구축 견적 (1회)</label>
+            <div class="num-input"><input id="roiSetup" type="number" inputmode="numeric" min="0" step="10000" value="1400000" aria-label="구축 견적"><span>원</span></div>
+            <p class="hint">아래 견적 시뮬레이터의 [ROI 계산기에 반영] 버튼으로 바로 옮길 수 있습니다.</p>
+          </div>
+          <div class="num-field">
+            <label for="roiMonthly">월 유지관리비 (선택)</label>
+            <div class="num-input"><input id="roiMonthly" type="number" inputmode="numeric" min="0" step="10000" value="0" aria-label="월 유지관리비"><span>원</span></div>
+            <p class="hint">유지관리를 신청하지 않으면 0원으로 두세요.</p>
+          </div>
+        </div>
+        <div class="panel roi-result" aria-live="polite">
+          <span class="panel-k">월 절감 시간</span>
+          <div class="roi-big"><b id="roiSavedHours">—</b><span>시간 / 월</span></div>
+          <div class="roi-metrics">
+            <div class="roi-metric"><span>월 절감 인건비</span><b id="roiSavedWon">—</b></div>
+            <div class="roi-metric"><span>투자 회수 기간</span><b id="roiPayback">—</b></div>
+            <div class="roi-metric"><span>1년 순절감 (구축비 차감)</span><b id="roiYearNet">—</b></div>
+            <div class="roi-metric"><span>1년 ROI</span><b id="roiPct">—</b></div>
+          </div>
+          <div class="bars">
+            <div class="bar-row"><span>도입 전 월 비용</span><div class="bar-track"><div class="bar-fill" id="barBefore"></div></div></div>
+            <div class="bar-row"><span>도입 후 월 비용</span><div class="bar-track"><div class="bar-fill after" id="barAfter"></div></div></div>
+          </div>
+          <p class="roi-say" id="roiSay">조건을 조정해 보세요.</p>
+          <p class="roi-note">계산식: 월 절감 시간 = 인원 × 1일 반복시간 × 월 근무일 × 절감률 · 월 절감 인건비 = 절감 시간 × 시간당 인건비. 교육·검수·관리 시간은 넣지 않은 보수적 시간 환산이며, 실제 효과는 업무마다 다릅니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE SIMULATOR -->
+  <section class="block" id="quote" style="background:linear-gradient(180deg,#f4faf8,#eef8f5);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Quote Simulator</span>
+        <h2>업종별 패키지 견적 시뮬레이터</h2>
+        <p>업종과 필요한 자동화를 고르면 예상 견적 범위·구축 기간·권장 패키지가 즉시 나옵니다. 마음에 들면 그대로 A4 제안서로 인쇄하세요.</p>
+      </div>
+      <div class="q-grid">
+        <div class="panel">
+          <fieldset class="q-fieldset">
+            <legend class="q-legend"><i>1</i>업종을 선택하세요</legend>
+            <div class="opt-grid" id="indGrid" role="radiogroup" aria-label="업종"></div>
+          </fieldset>
+          <fieldset class="q-fieldset">
+            <legend class="q-legend"><i>2</i>필요한 자동화를 고르세요 <span style="font-size:11.5px;color:var(--muted);font-weight:600">(복수 선택)</span></legend>
+            <div class="opt-grid mods" id="modGrid"></div>
+          </fieldset>
+          <fieldset class="q-fieldset">
+            <legend class="q-legend"><i>3</i>규모와 일정</legend>
+            <div class="seg" id="sizeSeg" role="radiogroup" aria-label="회사 규모"></div>
+            <div class="seg" id="urgSeg" role="radiogroup" aria-label="일정" style="margin-top:9px"></div>
+            <div class="links-row" style="margin-top:16px">
+              <span class="q-legend" style="margin:0;font-weight:700">연동할 기존 프로그램 수</span>
+              <div class="stepper">
+                <button class="step-btn" type="button" id="linkMinus" aria-label="연동 수 줄이기">−</button>
+                <output id="linkOut" aria-live="polite">0개</output>
+                <button class="step-btn" type="button" id="linkPlus" aria-label="연동 수 늘리기">+</button>
+              </div>
+            </div>
+            <p class="hint" style="margin-top:8px">엑셀·홈페이지·관리도구 등 이미 쓰는 프로그램과의 연동 1개당 80,000원.</p>
+          </fieldset>
+        </div>
+
+        <aside class="q-summary" aria-live="polite" aria-label="예상 견적 요약">
+          <div class="qs-head">
+            <span>예상 견적 (VAT 별도)</span>
+            <div class="qs-range"><b id="qLow">—</b><small>~</small><b id="qHigh">—</b><small>원</small></div>
+          </div>
+          <div class="qs-body">
+            <div class="qs-kpis">
+              <div class="qs-kpi"><span>예상 구축 기간</span><b id="qWeeks">—</b></div>
+              <div class="qs-kpi"><span>권장 패키지</span><b id="qPkg">—</b></div>
+            </div>
+            <ul class="qs-list" id="qRows"></ul>
+            <div class="qs-incl" id="qIncl">포함: 무료 진단 1회 · 업무 설계 · 구축·테스트 · 인수인계 교육 1회 · 1개월 무상 수정</div>
+            <p class="qs-note warn" id="qWarn" hidden></p>
+            <p class="qs-note">표기 금액은 온라인 시뮬레이터 산출 예시입니다. 무료 진단 후 범위·금액을 서면으로 고정 견적 확정합니다.</p>
+            <div class="qs-actions">
+              <button class="btn btn-primary" type="button" id="printBtn">A4 제안서 인쇄</button>
+              <div class="row2">
+                <button class="btn btn-outline" type="button" id="applyRoiBtn">ROI 계산기에 반영</button>
+                <button class="btn btn-outline" type="button" id="copyQuoteBtn">문의 문구 복사</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="pk-grid" style="margin-top:30px" id="packages">
+        <article class="pk">
+          <h3>Starter</h3>
+          <p class="pk-sub">핵심 업무 1개를 빠르게 자동화해 확실한 시간 절감을 만들고 싶을 때</p>
+          <div class="pk-price"><b>50~90만</b><span>원 · VAT 별도</span></div>
+          <ul>
+            <li><svg><use href="#ic-check"/></svg>자동화 모듈 1개</li>
+            <li><svg><use href="#ic-check"/></svg>기존 프로그램 연동 1개</li>
+            <li><svg><use href="#ic-check"/></svg>구축 1~2주 · 인수 교육 1회</li>
+            <li><svg><use href="#ic-check"/></svg>1개월 무상 수정</li>
+          </ul>
+          <button class="btn btn-outline btn-sm" type="button" data-pkg="small">시뮬레이터에서 시작</button>
+        </article>
+        <article class="pk pop">
+          <span class="pk-badge">가장 많이 선택</span>
+          <h3>Growth</h3>
+          <p class="pk-sub">주문 → 송장 → 정산처럼 이어지는 흐름 전체를 연결하고 싶을 때</p>
+          <div class="pk-price"><b>120~190만</b><span>원 · VAT 별도</span></div>
+          <ul>
+            <li><svg><use href="#ic-check"/></svg>자동화 모듈 2~3개</li>
+            <li><svg><use href="#ic-check"/></svg>기존 프로그램 연동 2개</li>
+            <li><svg><use href="#ic-check"/></svg>구축 2~4주 · 인수 교육 2회</li>
+            <li><svg><use href="#ic-check"/></svg>1개월 무상 수정 + 주간 리포트 1종</li>
+          </ul>
+          <button class="btn btn-primary btn-sm" type="button" data-pkg="mid">시뮬레이터에서 확인</button>
+        </article>
+        <article class="pk">
+          <h3>Scale</h3>
+          <p class="pk-sub">공공입찰·리드·영업처럼 거래처 단위로 돌아가는 구조를 만들고 싶을 때</p>
+          <div class="pk-price"><b>220~300만</b><span>원 · VAT 별도</span></div>
+          <ul>
+            <li><svg><use href="#ic-check"/></svg>자동화 모듈 3~4개 이상</li>
+            <li><svg><use href="#ic-check"/></svg>기존 프로그램 연동 3개 이상</li>
+            <li><svg><use href="#ic-check"/></svg>구축 4~6주 · 인수 교육 3회</li>
+            <li><svg><use href="#ic-check"/></svg>2개월 무상 수정 + 대시보드·리포트</li>
+            <li><svg><use href="#ic-check"/></svg>월 유지관리 선택 (월 10~25만 원)</li>
+          </ul>
+          <button class="btn btn-outline btn-sm" type="button" data-pkg="large">시뮬레이터에서 확인</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="block why" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why AutoFlow</span>
+        <h2>도입 후에 발목 잡지 않는 자동화.</h2>
+        <p>비싼 솔루션을 팔지 않습니다. 이미 쓰는 도구 위에서, 내부에서 직접 운영할 수 있게 만들어 드립니다.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card">
+          <h3><svg><use href="#ic-swap"/></svg>기존 도구를 바꾸지 않습니다</h3>
+          <p>엑셀·구글 스프레드시트·메일·홈페이지·쇼핑몰 관리도구 위에서 그대로 연결합니다. 익숙한 화면을 유지합니다.</p>
+        </article>
+        <article class="why-card">
+          <h3><svg><use href="#ic-key"/></svg>락인 없이 전부 넘깁니다</h3>
+          <p>계정·문서·스크립트·설정 전체를 인수해 내부에서 직접 운영할 수 있습니다. 인수인계 교육과 매뉴얼까지 포함입니다.</p>
+        </article>
+        <article class="why-card">
+          <h3><svg><use href="#ic-doc"/></svg>계약 전에 견적을 고정합니다</h3>
+          <p>범위·일정·금액을 서면으로 확정하고, 범위 밖 작업은 사전 승인 없이 진행하지 않습니다. 추가 비용 조건도 미리 밝힙니다.</p>
+        </article>
+        <article class="why-card">
+          <h3><svg><use href="#ic-shield"/></svg>데이터는 고객 계정에</h3>
+          <p>별도 서버에 고객 데이터를 쌓지 않고, 고객이 쓰는 계정 권한 안에서 처리합니다. 계약 시 비밀유지 조항을 포함합니다.</p>
+        </article>
+      </div>
+      <div class="tool-strip" aria-label="연결 가능한 도구">
+        <span>구글 스프레드시트</span><span>Gmail·메일</span><span>카카오 알림톡·문자</span><span>홈페이지 문의 폼</span><span>쇼핑몰 관리도구</span><span>엑셀</span><span>노코드 자동화 도구</span><span>Python</span><span>대시보드·리포트</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="kicker">FAQ</span>
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>어느 규모의 회사에 맞나요?</summary>
+          <p>1~4인 소규모 사업장부터 20인 이상 부서까지 맞춥니다. 담당자가 1명이라도 매일 반복하는 업무가 있다면 자동화 효과가 바로 납니다.</p>
+        </details>
+        <details class="faq">
+          <summary>개발 지식이 없는데 운영할 수 있나요?</summary>
+          <p>네. 담당자 인수인계 교육과 매뉴얼을 드리고, 운영 중 기능 수정은 유지관리로 지원합니다. 일상 사용은 버튼 클릭과 시트 입력 수준으로 맞춥니다.</p>
+        </details>
+        <details class="faq">
+          <summary>얼마나 걸리나요?</summary>
+          <p>자동화 1개는 1~2주, 2~3개를 연결하면 2~4주, 부서 단위 파이프라인은 4~6주가 기본입니다. 급행 일정은 15% 할증으로 2주 내 구축을 지원합니다.</p>
+        </details>
+        <details class="faq">
+          <summary>비용은 얼마인가요?</summary>
+          <p>구축은 50만~300만 원대(1회·VAT 별도)이고, 희망하실 때만 월 유지관리를 선택합니다. 위 견적 시뮬레이터에서 업종과 모듈을 고르면 예상 범위를 즉시 볼 수 있습니다.</p>
+        </details>
+        <details class="faq">
+          <summary>쇼핑몰·ERP·홈페이지를 바꿔야 하나요?</summary>
+          <p>아니요. 기존 시스템에 붙여 연동합니다. 교체 없이 시작하고, 데이터는 지금 쓰는 계정 안에 그대로 둡니다.</p>
+        </details>
+        <details class="faq">
+          <summary>어떤 서비스와 연계할 수 있나요?</summary>
+          <p>구글 스프레드시트·Gmail, 카카오 알림톡·문자, 홈페이지 문의 폼, 쇼핑몰 관리도구, 엑셀, 노코드 자동화 도구와 파이썬을 조합합니다. 필요한 만큼만 쓰고 불필요한 유료 구독은 붙이지 않습니다.</p>
+        </details>
+        <details class="faq">
+          <summary>세금계산서 발행도 자동으로 되나요?</summary>
+          <p>표준 발행·조회 방식을 따르며, 발행 전 담당자의 최종 승인 단계를 둡니다. 홈택스 수기 등록을 보조하는 방식도 가능합니다. 세무 판단이 필요한 부분은 세무사 확인을 권합니다.</p>
+        </details>
+        <details class="faq">
+          <summary>데이터 보안은 괜찮은가요?</summary>
+          <p>고객이 쓰는 계정 권한 안에서만 동작하고 별도 서버에 고객 데이터를 저장하지 않습니다. 계약 시 비밀유지 조항을 포함하고, 인수인계 후에는 접근 권한을 정리합니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker">Free Diagnosis</span>
+        <h2>30분 무료 진단으로,<br>자동화할 수 있는 업무를 찾아드립니다.</h2>
+        <p class="lead">어떤 업무부터 자동화하면 좋을지, 얼마나 걸리고 비용은 어느 정도인지 30분 안에 정리해 드립니다. 영업 전화가 아니라 진단 신청에 대한 회신만 드립니다.</p>
+        <ul class="contact-points">
+          <li><svg><use href="#ic-clock"/></svg>30분 통화 또는 화상 진단 (무료)</li>
+          <li><svg><use href="#ic-doc"/></svg>자동화 우선순위 1~3개 정리</li>
+          <li><svg><use href="#ic-check"/></svg>같은 날 예상 견적 범위와 일정 안내</li>
+        </ul>
+        <p class="contact-note">문의: <b>ltrip21@naver.com</b> · 운영: AutoFlow 운영팀 (엘트립(주))</p>
+      </div>
+      <form class="form-card" id="contactForm" novalidate>
+        <div class="frow-2">
+          <div class="frow">
+            <label for="cCompany">회사·팀 이름</label>
+            <input id="cCompany" type="text" placeholder="예) ○○전기 주식회사" autocomplete="organization">
+          </div>
+          <div class="frow">
+            <label for="cContact">연락처 (이메일 또는 전화)</label>
+            <input id="cContact" type="text" placeholder="예) 010-0000-0000 또는 mail@company.co.kr" autocomplete="email">
+          </div>
+        </div>
+        <div class="frow">
+          <label for="cType">자동화가 필요한 업무</label>
+          <select id="cType">
+            <option>세금계산서·견적 자동화</option>
+            <option>쇼핑몰 주문·송장 통합</option>
+            <option>공공입찰·리드 수집</option>
+            <option>숏폼·SNS 자동 발행</option>
+            <option>기타 반복 업무</option>
+          </select>
+        </div>
+        <div class="frow">
+          <label for="cMsg">지금 어떻게 처리하고 있나요? (선택)</label>
+          <textarea id="cMsg" placeholder="예) 매일 아침 세 채널 주문을 엑셀로 옮기고 송장을 하나씩 입력합니다. 하루 2시간 정도 걸려요."></textarea>
+        </div>
+        <div class="form-actions">
+          <a class="btn btn-primary" id="mailtoBtn" href="mailto:ltrip21@naver.com"><svg style="width:18px;height:18px"><use href="#ic-mail"/></svg>메일로 문의 보내기</a>
+          <button class="btn btn-outline" type="button" id="copyInquiryBtn"><svg style="width:18px;height:18px"><use href="#ic-copy"/></svg>문의 문구 복사</button>
+        </div>
+        <p class="hint" style="margin-top:10px">버튼을 누르면 메일 앱이 열립니다 — 자동으로 발송되지 않습니다. 복사한 문구를 문자·메신저로 보내셔도 됩니다.</p>
+        <div class="inq-preview" id="inqPreview" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="data:image/webp;base64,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" width="36" height="36" alt="">
+        <b>AutoFlow</b>
+      </div>
+      <nav class="foot-links" aria-label="바닥글 메뉴">
+        <a href="#services">자동화 서비스</a>
+        <a href="#roi">ROI 계산기</a>
+        <a href="#quote">패키지 견적</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">무료 진단 신청</a>
+      </nav>
+    </div>
+    <div class="foot-info">
+      <b>운영</b> AutoFlow 운영팀 · 엘트립(주) · 사업자등록번호 844-88-02027 · <b>문의</b> ltrip21@naver.com<br>
+      표기된 견적 금액은 온라인 시뮬레이터 산출 예시이며, 무료 진단 후 서면으로 확정됩니다. 세무·법률 판단은 관련 전문가의 확인을 권장합니다.<br>
+      © 2026 AutoFlow. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<div class="print-sheet" id="printSheet"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+  var ICON = "data:image/webp;base64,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";
+
+  /* ---------- helpers ---------- */
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+  function won(n){ return new Intl.NumberFormat('ko-KR').format(Math.round(n)) + '원'; }
+  function num(n){ return new Intl.NumberFormat('ko-KR').format(Math.round(n)); }
+  function round10k(n){ return Math.round(n/10000)*10000; }
+  var toastTimer;
+  function toast(msg){
+    var t = $('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2600);
+  }
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text).then(function(){ return true; }).catch(function(){ return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+  function legacyCopy(text){
+    try{
+      var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); var ok = document.execCommand('copy'); document.body.removeChild(ta); return ok;
+    }catch(e){ return false; }
+  }
+
+  /* ---------- mobile nav ---------- */
+  var menuBtn = $('menuBtn'), nav = $('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- data ---------- */
+  var MODULES = [
+    { id:'tax',    name:'세금계산서·견적 자동화', price:450000, note:'견적→계산서→입금 확인' },
+    { id:'order',  name:'쇼핑몰 주문·송장 통합',  price:550000, note:'주문 수집·송장·정산' },
+    { id:'bid',    name:'공공입찰·리드 수집',    price:650000, note:'공고 수집·필터·알림' },
+    { id:'sns',    name:'숏폼·SNS 예약 발행',    price:400000, note:'예약 발행·성과 리포트' },
+    { id:'notify', name:'알림톡·메일 자동 발송',  price:250000, note:'발송·안내 자동화' },
+    { id:'report', name:'주간 리포트·대시보드',   price:300000, note:'지표 자동 집계' },
+    { id:'ai',     name:'AI 문의·리뷰 분류',      price:350000, note:'분류·요약·태깅' },
+    { id:'erp',    name:'기존 시스템 연동',       price:300000, note:'ERP·홈페이지·관리도구' }
+  ];
+  var INDUSTRIES = [
+    { id:'mfg',     name:'제조·도매·B2B 납품',   note:'견적·세금계산서·납품 송장이 매일', base:600000, mods:['tax','order'] },
+    { id:'commerce',name:'쇼핑몰·이커머스',       note:'채널이 늘수록 주문·송장·정산이 꼬임', base:600000, mods:['order','notify','report'] },
+    { id:'build',   name:'건설·인테리어·시공',   note:'현장별 견적·발주·정산이 반복', base:600000, mods:['tax','notify'] },
+    { id:'bid',     name:'공공입찰·B2G',         note:'매일 올라오는 공고를 놓치면 안 됨', base:700000, mods:['bid','report'] },
+    { id:'service', name:'병원·학원·서비스',     note:'예약·문의 응대와 후속 안내가 반복', base:550000, mods:['notify','report'] },
+    { id:'creator', name:'크리에이터·스몰브랜드', note:'콘텐츠 발행과 주문 응대를 혼자 감당', base:500000, mods:['sns','ai'] },
+    { id:'other',   name:'기타·직접 선택',       note:'어떤 업무든 가장 큰 병목부터', base:600000, mods:[] }
+  ];
+  var SIZES = [
+    { id:'small', name:'소규모', note:'1~4인', add:0 },
+    { id:'mid',   name:'중간',   note:'5~20인', add:250000 },
+    { id:'large', name:'대규모', note:'20인+',  add:500000 }
+  ];
+  var URG = [
+    { id:'normal', name:'일반', note:'3~4주', mult:1 },
+    { id:'fast',   name:'급행', note:'2주 · 15% 할증', mult:1.15 }
+  ];
+
+  /* ---------- render option grids ---------- */
+  var indGrid = $('indGrid');
+  indGrid.innerHTML = INDUSTRIES.map(function(ind){
+    return '<label class="opt"><input type="radio" name="industry" value="' + ind.id + '">' +
+      '<span class="box"><b>' + esc(ind.name) + '</b><small>' + esc(ind.note) + '</small></span></label>';
+  }).join('');
+
+  var modGrid = $('modGrid');
+  modGrid.innerHTML = MODULES.map(function(m){
+    return '<label class="opt"><input type="checkbox" name="module" value="' + m.id + '">' +
+      '<span class="box"><span class="row"><b>' + esc(m.name) + '</b><span class="price">+' + num(m.price) + '원</span></span>' +
+      '<small>' + esc(m.note) + '</small></span></label>';
+  }).join('');
+
+  var sizeSeg = $('sizeSeg');
+  sizeSeg.innerHTML = SIZES.map(function(s){
+    return '<label class="opt"><input type="radio" name="size" value="' + s.id + '">' +
+      '<span class="box"><b>' + esc(s.name) + '</b><small>' + esc(s.note) + '</small></span></label>';
+  }).join('');
+
+  var urgSeg = $('urgSeg');
+  urgSeg.innerHTML = URG.map(function(u){
+    return '<label class="opt"><input type="radio" name="urgency" value="' + u.id + '">' +
+      '<span class="box"><b>' + esc(u.name) + '</b><small>' + esc(u.note) + '</small></span></label>';
+  }).join('');
+
+  /* ---------- quote state ---------- */
+  var qs = { industry:'mfg', size:'small', urgency:'normal', links:0 };
+  function curIndustry(){ return INDUSTRIES.filter(function(i){ return i.id === qs.industry; })[0] || INDUSTRIES[0]; }
+  function selectedMods(){
+    var out = [];
+    modGrid.querySelectorAll('input[name="module"]:checked').forEach(function(el){ out.push(el.value); });
+    return out;
+  }
+  function findIndustry(id){ return INDUSTRIES.filter(function(i){ return i.id === id; })[0] || INDUSTRIES[0]; }
+  function applyIndustry(id){
+    qs.industry = id;
+    var ind = findIndustry(id);
+    modGrid.querySelectorAll('input[name="module"]').forEach(function(el){
+      el.checked = ind.mods.indexOf(el.value) >= 0;
+    });
+  }
+
+  function setRadios(name, value){
+    document.querySelectorAll('input[name="' + name + '"]').forEach(function(el){ el.checked = (el.value === value); });
+  }
+
+  function calcQuote(){
+    var ind = curIndustry();
+    var mods = selectedMods();
+    var rows = [{ label:'기본 진단·설계·구축', amount: ind.base }];
+    var modsTotal = 0;
+    mods.forEach(function(id){
+      var m = MODULES.filter(function(x){ return x.id === id; })[0];
+      if(m){ modsTotal += m.price; rows.push({ label:m.name, amount:m.price }); }
+    });
+    var size = SIZES.filter(function(s){ return s.id === qs.size; })[0] || SIZES[0];
+    if(size.add){ rows.push({ label:'규모 보정 (' + size.note + ')', amount:size.add }); }
+    var linksAdd = qs.links * 80000;
+    if(linksAdd){ rows.push({ label:'연동 프로그램 ' + qs.links + '개', amount:linksAdd }); }
+    var subtotal = ind.base + modsTotal + size.add + linksAdd;
+    var urgent = qs.urgency === 'fast';
+    var total = round10k(subtotal * (urgent ? 1.15 : 1));
+    if(urgent){ rows.push({ label:'급행 일정 할증 (15%)', amount: total - subtotal }); }
+    var low = Math.max(500000, round10k(total * 0.95));
+    var high = Math.min(3000000, round10k(total * 1.15));
+    if(low > high){ low = high; }
+    var oversize = total * 1.15 > 3000000;
+    var weeks = 2.0 + mods.length * 0.5 + (qs.size === 'mid' ? 0.5 : qs.size === 'large' ? 1 : 0) + qs.links * 0.2 + (ind.id === 'bid' ? 0.5 : 0);
+    if(urgent){ weeks *= 0.75; }
+    weeks = Math.max(1, Math.round(weeks * 2) / 2);
+    var pkg = high <= 900000 ? 'Starter' : high <= 2000000 ? 'Growth' : 'Scale';
+    return { ind:ind, mods:mods, rows:rows, low:low, high:high, weeks:weeks, pkg:pkg, oversize:oversize, total:total };
+  }
+
+  function renderQuote(){
+    var q = calcQuote();
+    $('qLow').textContent = num(q.low);
+    $('qHigh').textContent = num(q.high);
+    $('qWeeks').textContent = '약 ' + q.weeks + '주';
+    $('qPkg').textContent = q.pkg;
+    var html = '';
+    q.rows.forEach(function(r){ html += '<li><span>' + esc(r.label) + '</span><b>' + won(r.amount) + '</b></li>'; });
+    html += '<li class="total"><span>합계 (중간값 기준)</span><b>' + won(q.total) + '</b></li>';
+    $('qRows').innerHTML = html;
+    var warn = $('qWarn');
+    if(q.oversize){
+      warn.hidden = false;
+      warn.textContent = '선택하신 범위가 기본 상한(300만 원)을 넘습니다 — 무료 진단에서 우선순위 1~2개만 먼저(분할 구축) 진행하는 것을 권장합니다.';
+    } else {
+      warn.hidden = true; warn.textContent = '';
+    }
+    return q;
+  }
+
+  indGrid.addEventListener('change', function(e){
+    if(e.target.name === 'industry'){ applyIndustry(e.target.value); renderQuote(); }
+  });
+  modGrid.addEventListener('change', function(){ renderQuote(); });
+  sizeSeg.addEventListener('change', function(e){ if(e.target.name === 'size'){ qs.size = e.target.value; renderQuote(); } });
+  urgSeg.addEventListener('change', function(e){ if(e.target.name === 'urgency'){ qs.urgency = e.target.value; renderQuote(); } });
+  $('linkMinus').addEventListener('click', function(){ qs.links = Math.max(0, qs.links - 1); $('linkOut').textContent = qs.links + '개'; renderQuote(); });
+  $('linkPlus').addEventListener('click', function(){ qs.links = Math.min(4, qs.links + 1); $('linkOut').textContent = qs.links + '개'; renderQuote(); });
+
+  // service card quick add
+  document.querySelectorAll('[data-module]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-module');
+      var box = modGrid.querySelector('input[name="module"][value="' + id + '"]');
+      if(box){
+        if(!box.checked){ box.checked = true; }
+        renderQuote();
+        var label = MODULES.filter(function(m){ return m.id === id; })[0];
+        toast((label ? label.name : '자동화') + ' 모듈을 견적에 담았습니다.');
+        $('quote').scrollIntoView({ behavior:'smooth', block:'start' });
+      }
+    });
+  });
+  document.querySelectorAll('[data-pkg]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pk = btn.getAttribute('data-pkg');
+      qs.links = 0; $('linkOut').textContent = '0개';
+      qs.urgency = 'normal'; setRadios('urgency','normal');
+      if(pk === 'small'){ qs.size = 'small'; setRadios('size','small'); applyIndustry('other'); setRadios('industry','other'); }
+      if(pk === 'mid'){ qs.size = 'small'; setRadios('size','small'); applyIndustry('mfg'); setRadios('industry','mfg'); }
+      if(pk === 'large'){ qs.size = 'large'; setRadios('size','large'); applyIndustry('bid'); setRadios('industry','bid'); }
+      renderQuote();
+      $('quote').scrollIntoView({ behavior:'smooth', block:'start' });
+      toast('시뮬레이터에 반영했습니다. 옵션을 조정해 보세요.');
+    });
+  });
+
+  /* ---------- ROI ---------- */
+  var roiEls = {
+    people: $('roiPeople'), hours: $('roiHours'), days: $('roiDays'), cost: $('roiCost'), rate: $('roiRate'),
+    setup: $('roiSetup'), monthly: $('roiMonthly')
+  };
+  function fillRange(el){
+    var min = +el.min, max = +el.max, v = +el.value;
+    el.style.setProperty('--fill', ((v - min) / (max - min) * 100) + '%');
+  }
+  function calcRoi(){
+    var people = Math.max(0, +roiEls.people.value || 0);
+    var hours = Math.max(0, +roiEls.hours.value || 0);
+    var days = Math.max(0, +roiEls.days.value || 0);
+    var cost = Math.max(0, +roiEls.cost.value || 0);
+    var rate = Math.min(100, Math.max(0, +roiEls.rate.value || 0));
+    var setup = Math.max(0, +roiEls.setup.value || 0);
+    var monthly = Math.max(0, +roiEls.monthly.value || 0);
+    var savedHours = people * hours * days * rate / 100;
+    var savedWon = savedHours * cost;
+    var beforeWon = people * hours * days * cost;
+    var afterWon = beforeWon - savedWon + monthly;
+    var netMonthly = savedWon - monthly;
+    var yearNet = netMonthly * 12 - setup;
+    var payback = netMonthly > 0 ? setup / netMonthly : Infinity;
+    var invested = setup + monthly * 12;
+    var roiPct = invested > 0 ? (yearNet / invested * 100) : 0;
+    $('outPeople').textContent = people + '명';
+    $('outHours').textContent = hours + '시간';
+    $('outDays').textContent = days + '일';
+    $('outCost').textContent = num(cost) + '원';
+    $('outRate').textContent = rate + '%';
+    [roiEls.people, roiEls.hours, roiEls.days, roiEls.cost, roiEls.rate].forEach(fillRange);
+    $('roiSavedHours').textContent = (Math.round(savedHours * 10) / 10).toLocaleString('ko-KR');
+    $('roiSavedWon').textContent = won(savedWon);
+    $('roiPayback').textContent = !isFinite(payback) ? '—' : (payback < 1 ? '< 1개월' : (Math.round(payback * 10) / 10) + '개월');
+    $('roiYearNet').textContent = won(yearNet);
+    $('roiPct').textContent = (roiPct > 0 ? '+' : '') + Math.round(roiPct) + '%';
+    var maxBar = Math.max(beforeWon, afterWon, 1);
+    $('barBefore').style.width = Math.max(4, beforeWon / maxBar * 100) + '%';
+    $('barAfter').style.width = Math.max(4, afterWon / maxBar * 100) + '%';
+    var say = $('roiSay');
+    if(netMonthly <= 0){
+      say.textContent = '현재 조건으로는 절감액이 유지관리비보다 적거나 같습니다. 담당 인원·시간·구축 견적을 다시 확인해 주세요.';
+    } else if(setup === 0){
+      say.textContent = '구축비가 0원으로 계산되었습니다. 월 순절감 ' + won(netMonthly) + ', 1년이면 ' + won(netMonthly * 12) + '입니다.';
+    } else if(payback < 1){
+      say.textContent = '도입 첫 달 안에 원금이 회수되는 수준입니다. 월 순절감 ' + won(netMonthly) + ', 1년 뒤 ' + won(yearNet) + ' 이득입니다.';
+    } else {
+      var pb = Math.round(payback * 10) / 10;
+      say.textContent = '도입 후 약 ' + pb + '개월 시점에 구축비를 회수하고, 1년 차에는 ' + (yearNet >= 0 ? '+' : '') + won(yearNet) + (yearNet >= 0 ? ' 이득입니다.' : ' 손실입니다. 조건을 다시 확인해 주세요.');
+    }
+    return { savedHours:savedHours, savedWon:savedWon, payback:payback, yearNet:yearNet, roiPct:roiPct, netMonthly:netMonthly, setup:setup, monthly:monthly, people:people, hours:hours, days:days, cost:cost, rate:rate };
+  }
+  Object.keys(roiEls).forEach(function(k){ roiEls[k].addEventListener('input', calcRoi); });
+  calcRoi();
+
+  /* ---------- proposal print ---------- */
+  function buildProposal(){
+    var q = calcQuote();
+    var r = calcRoi();
+    var now = new Date();
+    function pad(n){ return n < 10 ? '0' + n : '' + n; }
+    var dstr = now.getFullYear() + '.' + pad(now.getMonth() + 1) + '.' + pad(now.getDate());
+    var pno = 'AF-' + now.getFullYear() + pad(now.getMonth() + 1) + pad(now.getDate()) + '-' + pad(now.getHours()) + pad(now.getMinutes());
+    var company = ($('cCompany').value || '').trim();
+    var modNames = q.mods.map(function(id){ var m = MODULES.filter(function(x){ return x.id === id; })[0]; return m ? m.name : id; });
+    var rowsHtml = q.rows.map(function(row){
+      return '<tr><td>' + esc(row.label) + '</td><td class="r">' + won(row.amount) + '</td></tr>';
+    }).join('');
+    var scopeHtml = modNames.length ? modNames.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join('') : '<li>기본 업무 진단·설계 (모듈 미선택)</li>';
+    var pkgDesc = { Starter:'핵심 업무 1개 자동화 · 구축 1~2주', Growth:'업무 2~3개 연결 · 구축 2~4주', Scale:'부서 단위 파이프라인 · 구축 4~6주' }[q.pkg];
+    var paybackTxt = !isFinite(r.payback) ? '—' : (r.payback < 1 ? '1개월 미만' : (Math.round(r.payback * 10) / 10) + '개월');
+    var sheet = $('printSheet');
+    sheet.innerHTML =
+      '<div class="ps-head">' +
+        '<div class="ps-brand"><img src="' + ICON + '" alt=""><div><b>AutoFlow</b><small>B2B 업무 자동화 대행 허브</small></div></div>' +
+        '<div class="ps-doc">제안번호 ' + esc(pno) + '<br>제안일 ' + dstr + '</div>' +
+      '</div>' +
+      '<h1>B2B 업무 자동화 구축 제안서</h1>' +
+      '<p class="ps-lead">반복 업무는 자동화하고, 사람은 영업과 판단에만. 아래 범위와 예상 견적은 온라인 시뮬레이터 기준이며, 무료 진단 후 서면 고정 견적으로 확정됩니다.</p>' +
+      '<div class="ps-meta">' +
+        '<div><span>대상</span><b>' + esc(company || '미지정 (진단 시 확정)') + '</b></div>' +
+        '<div><span>업종</span><b>' + esc(q.ind.name) + '</b></div>' +
+        '<div><span>권장 패키지</span><b>' + esc(q.pkg) + '</b></div>' +
+        '<div><span>예상 구축 기간</span><b>약 ' + q.weeks + '주</b></div>' +
+      '</div>' +
+      '<h2>1. 제안 요약</h2>' +
+      '<p>' + esc(q.ind.name) + ' 업무 기준으로 <b>' + esc(q.pkg) + '</b> 패키지(' + esc(pkgDesc) + ')를 권장합니다. 선택하신 자동화 모듈 ' + q.mods.length + '개와 기존 프로그램 연동 ' + qs.links + '개를 포함한 범위입니다.</p>' +
+      '<h2>2. 자동화 범위</h2>' +
+      '<ul>' + scopeHtml + '</ul>' +
+      '<h2>3. 예상 견적 (VAT 별도)</h2>' +
+      '<table class="ps-avoid"><thead><tr><th>항목</th><th class="r">금액</th></tr></thead><tbody>' + rowsHtml +
+      '<tr><td><b>예상 견적 범위</b></td><td class="r ps-total">' + won(q.low) + ' ~ ' + won(q.high) + '</td></tr></tbody></table>' +
+      '<p style="margin-top:4px;font-size:8.5pt;color:#555">* 표기 범위는 시뮬레이터 예시이며, 무료 진단 후 고정 견적으로 확정합니다. VAT 별도.</p>' +
+      '<h2>4. 기대 효과 (현재 조건 기준 보수적 시간 환산)</h2>' +
+      '<div class="ps-box ps-avoid"><div class="ps-grid2">' +
+        '<div><b>월 절감 시간</b><br>' + (Math.round(r.savedHours * 10) / 10).toLocaleString('ko-KR') + '시간 / 월</div>' +
+        '<div><b>월 절감 인건비</b><br>' + won(r.savedWon) + '</div>' +
+        '<div><b>투자 회수 기간</b><br>' + esc(paybackTxt) + '</div>' +
+        '<div><b>1년 순절감 (구축비 차감)</b><br>' + won(r.yearNet) + '</div>' +
+      '</div></div>' +
+      '<p>계산 조건: 담당 ' + r.people + '명 · 1인당 1일 ' + r.hours + '시간 · 월 ' + r.days + '일 · 시간당 인건비 ' + won(r.cost) + ' · 자동화 절감률 ' + r.rate + '% · 구축 견적 ' + won(r.setup) + ' · 월 유지비 ' + won(r.monthly) + '</p>' +
+      '<h2>5. 포함 사항 / 제외 사항</h2>' +
+      '<ul><li><b>포함:</b> 무료 진단 1회 · 자동화 설계 · 구축·테스트 · 인수인계 교육 1회 · 1개월 무상 수정 · 매뉴얼</li>' +
+      '<li><b>제외:</b> 유료 SaaS 구독료·문자/알림톡 발송 요금 등 외부 서비스 이용료, 기존 프로그램의 API 미제공으로 인한 별도 개발, 세무·법률 자문</li>' +
+      '<li><b>추가 옵션:</b> 월 유지관리 (월 10~25만 원, 희망 시) · 급행 일정 (15% 할증)</li></ul>' +
+      '<h2>6. 진행 절차</h2>' +
+      '<table class="ps-avoid"><thead><tr><th>단계</th><th>내용</th><th>기간</th></tr></thead><tbody>' +
+      '<tr><td>01 진단</td><td>30분 무료 진단 — 업무 흐름과 반복 시간 확인</td><td>Day 0</td></tr>' +
+      '<tr><td>02 설계·견적</td><td>범위·일정·금액 서면 확정</td><td>Day 1~3</td></tr>' +
+      '<tr><td>03 구축·테스트</td><td>실제 데이터로 병렬 검증 후 전환</td><td>Day 3~14</td></tr>' +
+      '<tr><td>04 인수·교육</td><td>매뉴얼·스크립트·계정 인계 및 담당자 교육</td><td>Day 14~28</td></tr>' +
+      '</tbody></table>' +
+      '<div class="ps-foot">운영: AutoFlow 운영팀 · 엘트립(주) · 사업자등록번호 844-88-02027 · 문의: ltrip21@naver.com<br>' +
+      '본 제안서는 온라인 시뮬레이터로 생성된 예시이며, 계약 조건은 무료 진단 후 서면으로 확정됩니다. 세무·법률 판단은 관련 전문가 확인을 권장합니다.</div>';
+  }
+  $('printBtn').addEventListener('click', function(){
+    buildProposal();
+    window.print();
+  });
+
+  /* ---------- quote actions ---------- */
+  $('applyRoiBtn').addEventListener('click', function(){
+    var q = calcQuote();
+    var mid = round10k((q.low + q.high) / 2);
+    roiEls.setup.value = mid;
+    calcRoi();
+    $('roi').scrollIntoView({ behavior:'smooth', block:'start' });
+    toast('구축 견적 ' + won(mid) + '을 ROI 계산기에 반영했습니다.');
+  });
+
+  function quoteInquiryText(){
+    var q = calcQuote();
+    var modNames = q.mods.map(function(id){ var m = MODULES.filter(function(x){ return x.id === id; })[0]; return m ? m.name : id; });
+    var lines = [];
+    lines.push('[AutoFlow — B2B 업무 자동화 무료 진단 신청]');
+    lines.push('· 업종: ' + q.ind.name);
+    lines.push('· 선택 범위: ' + (modNames.length ? modNames.join(', ') : '기본 진단·설계'));
+    lines.push('· 규모/일정: ' + (SIZES.filter(function(s){ return s.id === qs.size; })[0] || {}).name + ' / ' + (URG.filter(function(u){ return u.id === qs.urgency; })[0] || {}).name);
+    lines.push('· 연동할 기존 프로그램: ' + qs.links + '개');
+    lines.push('· 예상 견적 범위(시뮬레이터): ' + won(q.low) + ' ~ ' + won(q.high) + ' (VAT 별도)');
+    lines.push('· 예상 기간: 약 ' + q.weeks + '주 · 권장 패키지: ' + q.pkg);
+    return lines.join('\n');
+  }
+  $('copyQuoteBtn').addEventListener('click', function(){
+    copyText(quoteInquiryText()).then(function(ok){
+      toast(ok ? '문의 문구를 복사했습니다. 메일·문자에 붙여 보내세요.' : '복사가 막혔습니다. 아래 문의 문구를 직접 복사해 주세요.');
+    });
+  });
+
+  /* ---------- inquiry form ---------- */
+  function inquiryText(){
+    var company = ($('cCompany').value || '').trim();
+    var contact = ($('cContact').value || '').trim();
+    var type = $('cType').value;
+    var msg = ($('cMsg').value || '').trim();
+    var lines = ['[AutoFlow — B2B 업무 자동화 무료 진단 신청]'];
+    lines.push('· 회사/팀: ' + (company || '(미입력)'));
+    lines.push('· 연락처: ' + (contact || '(미입력)'));
+    lines.push('· 필요 업무: ' + type);
+    if(msg){ lines.push('· 현재 처리 방식: ' + msg); }
+    lines.push('· 진단 희망: 30분 무료 진단');
+    return lines.join('\n');
+  }
+  function refreshMailto(){
+    var subject = '[AutoFlow] B2B 업무 자동화 무료 진단 신청';
+    $('mailtoBtn').href = 'mailto:ltrip21@naver.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(inquiryText());
+    var pv = $('inqPreview');
+    pv.textContent = inquiryText();
+  }
+  ['cCompany','cContact','cType','cMsg'].forEach(function(id){
+    $(id).addEventListener('input', refreshMailto);
+    $(id).addEventListener('change', refreshMailto);
+  });
+  refreshMailto();
+  $('copyInquiryBtn').addEventListener('click', function(){
+    var text = inquiryText();
+    var pv = $('inqPreview'); pv.textContent = text; pv.classList.add('show');
+    copyText(text).then(function(ok){
+      toast(ok ? '문의 문구를 복사했습니다.' : '복사가 막혔습니다. 표시된 문구를 직접 선택해 복사해 주세요.');
+    });
+  });
+
+  /* prevent accidental form submit/reload */
+  $('contactForm').addEventListener('submit', function(e){ e.preventDefault(); refreshMailto(); });
+
+  /* ---------- init simulator ---------- */
+  applyIndustry('mfg');
+  setRadios('industry','mfg');
+  setRadios('size','small');
+  setRadios('urgency','normal');
+  renderQuote();
+})();
+</script>
+</body>
+</html>
