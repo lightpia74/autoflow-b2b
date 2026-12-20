@@ -35,5 +35,5 @@ LD_LIBRARY_PATH=/workspace/.pwlibs:/workspace/.local/chromedeps python3 tests/qa
 ## 운영
 
 - 운영: AutoFlow 운영팀 · 엘트립(주) · 사업자등록번호 844-88-02027
-- 문의: ltrip21@naver.com
+- 문의: ellootools@gmail.com
 - 표기 금액은 시뮬레이터 예시이며 무료 진단 후 서면 고정 견적으로 확정합니다.
